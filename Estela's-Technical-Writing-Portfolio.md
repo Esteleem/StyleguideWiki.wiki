@@ -1,7 +1,7 @@
-# Technical Writing Portfolio
-## Prepared by Estela Mora Alfonsín
+# An English Style Guide 
+## Recommendations for editors and proofreaders
 
-This is a sample portfolio.
+
 
 |column 1| column 2| column 3|
 |---|---|---|
