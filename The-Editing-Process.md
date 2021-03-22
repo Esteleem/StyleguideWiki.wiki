@@ -26,7 +26,7 @@ To add track changes, follow three simple steps:
 
 ### Example of a text edited with Track Changes
 
-
+![Example of Track changes](https://github.com/Esteleem/estelasportfolio/blob/3b529065ac61ded6e79ff13d96152e4dbb56998d/track%20changes.JPG)
 
 
 
