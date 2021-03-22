@@ -56,8 +56,21 @@ The subject and the verb of a sentence must always agree in number.
 #### Uses:
 * Independent clauses joined by _and_
 * Dependent clauses in initial position
-* Restrictive clauses or phrases
+* Nonrestrictive clauses or phrases
 * Enumerations and Oxford comma
+
+### Examples:
+|Use|Example|
+|---|---|
+|Independent clauses joined by _and_|“...she hadn’t had time to shower and change, and her hair was held back with an elastic band.”|
+|Dependent clauses in initial position| If I were you, I'd better watch out.|
+|Nonrestrictive clauses or phrases| “O’Neill’s play, _The Hairy Ape_, was being revived.” (The author has only one play.)|
+|Enumerations and Oxford comma|“The bishops of Winchester, Bristol, Salisbury, and Bath and Wells.” (Baths and Wells share bishops)|
+
+
+
+
+
 
 
 
