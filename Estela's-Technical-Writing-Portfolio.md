@@ -1,5 +1,6 @@
 
 ## Recommendations for editors and proofreaders
+In this page, I provide tools for editors and proofreaders to go about editing assignments.
 
 ## Table of Contents
 1. [Editing and Proofreading](#Editing-and-Proofreading)
