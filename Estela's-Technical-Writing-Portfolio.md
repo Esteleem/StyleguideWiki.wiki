@@ -1,4 +1,4 @@
-## An English Style Guide 
+
 ## Recommendations for editors and proofreaders
 
 ## Table of Contents
