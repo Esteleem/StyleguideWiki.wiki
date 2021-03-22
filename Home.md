@@ -9,6 +9,6 @@ Welcome to the estelasportfolio wiki!
 |Email|[e.moraalfonsin@gmail.com](mailto:e.moraalfonsin@gmail.com)|
 
 
-![Estela's professional image](imagen perfil profesional.jpg)
+
 
 ### Contact me!
