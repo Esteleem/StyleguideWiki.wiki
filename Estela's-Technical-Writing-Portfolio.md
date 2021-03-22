@@ -40,7 +40,30 @@ Institute of Electrical and Electronics Engineers (IEEE) Style
 **“House” Style Manuals:**
 Microsoft Style Guide
 
- 
+# Key Concepts of Grammar
+### Subject-Verb Agreement
+The subject and the verb of a sentence must always agree in number.
+#### Collective nouns
+* Use a plural verb when the subject is a collective noun conveying the idea of plurality.
+
+* Use a singular verb when the subject is a collective noun conveying the idea of unity.
+
+|Usage|Collective nouns are treated as single units in American English|
+|---|---|
+
+# Key Concepts of Punctuation
+### Comma
+#### Uses:
+* Independent clauses joined by _and_
+* Dependent clauses in initial position
+* Restrictive clauses or phrases
+* Enumerations and Oxford comma
+
+
+
+
+
+
 
 
 
