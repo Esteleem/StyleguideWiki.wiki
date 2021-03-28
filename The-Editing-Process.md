@@ -30,7 +30,7 @@ To add track changes, follow three simple steps:
 
 ### Access to instructions in HTML
 
-[Steps to Track Changes in HTML](file:///C:/Users/emora/OneDrive/Desktop/ESTELA/UDEMY-TECHNICAL%20WRITING/oxigen%20xml%20sample/out/html5/demo_steps_track_changes.html)
+[Steps to Track Changes in HTML](demo_steps_track_changes.html)
 
 
 
