@@ -28,6 +28,12 @@ To add track changes, follow three simple steps:
 
 ![Example of Track changes](https://github.com/Esteleem/estelasportfolio/blob/3b529065ac61ded6e79ff13d96152e4dbb56998d/track%20changes.JPG)
 
+### Access to instructions in HTML
+
+[Steps to Track Changes in HTML](HTML:file:///C:/Users/emora/OneDrive/Desktop/ESTELA/UDEMY-TECHNICAL%20WRITING/oxigen%20xml%20sample/out/html5/demo_steps_track_changes.html)
+
+
+
 
 
 
