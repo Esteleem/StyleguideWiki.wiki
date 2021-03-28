@@ -30,7 +30,7 @@ To add track changes, follow three simple steps:
 
 ### Access to instructions in HTML
 
-[Steps to Track Changes in HTML](demo_steps_track_changes.html)
+[Steps to Track Changes in HTML](https://github.com/Esteleem/estelasportfolio/blob/ad089c4db8280a5f413fdeb122ab686cc66bc31f/demo_steps_track_changes.html)
 
 
 
