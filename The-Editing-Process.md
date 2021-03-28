@@ -16,7 +16,7 @@ This page provides an overview of the editing process and the editing tools avai
 This subsection provides information about MS Word's track changes.
 
 ### Using Track Changes
-The Track Changes function allows you to add temporary changes to a text to facilitate editing and proofreading. The changes added using this functionality are colored and highlighted so they can be easily identified and accepted or rejected.
+The Track Changes function allows you to add temporary changes to a text to facilitate editing and proofreading. The changes added using this functionality are colored and underlined so they can be easily identified and accepted or rejected.
 
 To add track changes, follow three simple steps:
 1. Go to the _Review_ tab.
